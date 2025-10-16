@@ -1,0 +1,17 @@
+{
+  "name": "desplegando-js",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Yadira Zeballos <yadira@tecsup.edu.pe>",
+  "license": "ISC",
+  "description": "",
+  "private": false,
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
